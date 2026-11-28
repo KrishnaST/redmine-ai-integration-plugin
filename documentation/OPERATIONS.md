@@ -1,6 +1,6 @@
 # Operations
 
-Plugin 1.3.0 is deployed to an independently managed Redmine installation as of 21 November 2026. Verified stack: Redmine 7.0.2.stable / Ruby 4.0.9 / Rails 8.1.4; Redmine's PostgreSQL installation was last verified as 18.7 on 19 November. All four source drivers load, settings/attachment/code pages render, and native SVG validation passes without saving a file. The existing async backend is unchanged. Enhancement is enabled with a saved API key and zero sources. At the latest inspection reasoning effort was low. The existing AI module is enabled in 35 projects and the enhancement permission in five signed-in roles. Code role selection and writable source opt-in are separate and both currently empty. Anonymous is excluded and existing issue visibility/edit requirements remain. Review the [latest rollout](DEPLOYMENT-2026-11-21.md) and reverify versions before future deployments.
+Before deployment, verify your Redmine, Ruby, Rails, database and optional source-driver versions. Keep installation-specific settings, access grants and deployment evidence in private operational records.
 
 ## Endpoints
 
