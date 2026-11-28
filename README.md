@@ -71,7 +71,7 @@ The existing ActiveJob backend must process the default queue. AsyncAdapter is s
 
 ## Installation and updates
 
-Target: server 192.0.2.10, application /srv/redmine/redmine/native, service redmine-native.service. Version 1.3.0 is deployed; the [Code with AI rollout](documentation/DEPLOYMENT-2026-11-21.md) and [initial installation/upgrades](documentation/DEPLOYMENT-2026-11-19.md) record the checks and remaining setup.
+Install the plugin into your own Redmine application. Keep server addresses, service-account names and deployment evidence in private operational records.
 
 Build with ruby tools/package.rb. The production archive dist/redmine_ai_integration-1.3.0.tar.gz contains only init.rb, app/, assets/, config/, db/ and lib/, under the required folder redmine_ai_integration. For a source checkout, copy those same production paths into plugins/redmine_ai_integration; do not copy the test Gemfile or development runtime.
 
